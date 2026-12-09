@@ -27,3 +27,6 @@ Jawab :
 - Toast: Untuk pemberitahuan singkat, contohnya notifikasi KRS berhasil disimpan.
 - Alert: Untuk memberikan peringatan, contohnya pemberitahuan bahwa jumlah SKS melebihi batas.
 - Modal: Untuk meminta konfirmasi, contohnya memastikan pengguna benar-benar ingin menghapus mata kuliah dari KRS.
+
+### Hasil dari coding
+![alt text](<Screenshot (79).png>)
